@@ -11,6 +11,7 @@ A stealth infrared alarm built with an **Arduino UNO R3**. When someone tries to
 
 
 <h3>Simulation</h3>
+
 https://github.com/user-attachments/assets/8d6d8674-8182-4c13-8d73-e02bdca38f28
 
 <h3>Hardware used</h3>
